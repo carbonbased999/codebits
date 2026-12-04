@@ -1,4 +1,6 @@
-﻿// Username maker
+// This is a collection of all my tools. my login manager, my calculator, my note taker and many more to come.
+
+// Username maker
 Console.WriteLine("Create a username:");
 string username = Console.ReadLine();
 
