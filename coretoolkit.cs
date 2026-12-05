@@ -26,7 +26,7 @@ if (usernameask == username && passwordask == password)
     // Commands
     while (true)
     {
-        Console.Write("What command do you want to run? calculator, notetaker, and exit are available.");
+        Console.Write("What command do you want to run? calculator, notetaker, and exit are available. ");
         string command = Console.ReadLine().ToLower();
 
         if (command == "calculator") // Calculator
@@ -35,7 +35,7 @@ if (usernameask == username && passwordask == password)
 
             while (true)
             {
-                Console.Write("What calculator command do you want to run? newcalc, exit are available.");
+                Console.Write("What calculator command do you want to run? newcalc, exit are available. ");
                 string calccommand = Console.ReadLine().ToLower();
 
                 if (calccommand == "newcalc")
@@ -68,7 +68,7 @@ if (usernameask == username && passwordask == password)
 
             while (true)
             {
-                Console.Write("What note command do you want to run? newnote, listall, exit are available.");
+                Console.Write("What note command do you want to run? newnote, listall, exit are available. ");
                 string notecommand = Console.ReadLine().ToLower();
 
                 if (notecommand == "newnote")
