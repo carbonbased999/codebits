@@ -26,27 +26,44 @@ if (usernameask == username && passwordask == password)
     // Commands
     while (true)
     {
-        Console.Write("What command do you want to run? ");
+        Console.Write("What command do you want to run? calculator, notetaker, and exit are available.");
         string command = Console.ReadLine().ToLower();
 
-        if (command == "calculator")
+        if (command == "calculator") // Calculator
         {
-            Console.WriteLine("Calculator started!");
+            Console.WriteLine("Starting calculator...");
 
-            // First number
-            Console.WriteLine("Enter your first number:");
-            int nb1 = int.Parse(Console.ReadLine());
+            while (true)
+            {
+                Console.Write("What calculator command do you want to run? newcalc, exit are available.");
+                string calccommand = Console.ReadLine().ToLower();
 
-            // Second number
-            Console.WriteLine("Enter your second number:");
-            int nb2 = int.Parse(Console.ReadLine());
+                if (calccommand == "newcalc")
+                {
+                    Console.WriteLine("Enter your first number:");
+                    int nb1 = int.Parse(Console.ReadLine());
 
-            // Calculate
-            int sum = nb1 + nb2;
-            Console.WriteLine("The sum is: " + sum);
+                    Console.WriteLine("Enter your second number:");
+                    int nb2 = int.Parse(Console.ReadLine());
+
+                    int sum = nb1 + nb2;
+                    Console.WriteLine("The sum is: " + sum);
+                }
+                else if (calccommand == "exit")
+                {
+                    Console.WriteLine("Exiting calculator...");
+                    break;
+                }
+                else
+                {
+                    Console.WriteLine("Unknown Command.");
+                }
+            }
         }
-        else if (command == "notetaker")
+        else if (command == "notetaker") // Note taker
         {
+            Console.WriteLine("Starting notetaker...");
+
             Console.WriteLine("Enter a note: ");
             string note = Console.ReadLine();
 
@@ -54,7 +71,7 @@ if (usernameask == username && passwordask == password)
 
             while (true)
             {
-                Console.Write("What command do you want to run? ");
+                Console.Write("What note command do you want to run? newnote, listall, exit are available.");
                 string notecommand = Console.ReadLine().ToLower();
 
                 if (notecommand == "newnote")
@@ -69,7 +86,7 @@ if (usernameask == username && passwordask == password)
                 }
                 else if (notecommand == "exit")
                 {
-                    Console.WriteLine("Goodbye!");
+                    Console.WriteLine("Exiting notetaker...");
                     break;
                 }
                 else
